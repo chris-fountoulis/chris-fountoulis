@@ -17,7 +17,7 @@ def get(url, headers):
 
 def clean_title(raw):
     t = html.unescape(raw)
-    t = re.sub(r"\s*[–—]\s*", ": ", t)  # house rule: no en or em dashes
+    t = re.sub(r"\s*[\u2013\u2014]\s*", ": ", t)  # house rule: no en or em dashes
     return t.replace("[", "\\[").replace("]", "\\]")
 
 

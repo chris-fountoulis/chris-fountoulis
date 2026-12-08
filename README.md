@@ -1,4 +1,4 @@
-### Hi, I'm Chris 👋
+### Hi, I'm Chris
 
 Co-Founder & CEO of [Growth Of Influence](https://growthofinfluence.com) and founder of [Purploom](https://purploom.com). I build AI agent systems that carry deep expertise to the people who decide: Horizon Europe dissemination and exploitation, and always-on visibility for expert firms.
 
