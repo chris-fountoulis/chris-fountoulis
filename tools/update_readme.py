@@ -16,9 +16,10 @@ def get(url, headers):
 
 
 def clean_title(raw):
-    t = html.unescape(raw)
+    t = html.unescape(re.sub(r"<[^>]*>", "", raw))  # rendered titles can carry inline HTML
     t = re.sub(r"\s*[\u2013\u2014]\s*", ": ", t)  # house rule: no en or em dashes
-    return t.replace("[", "\\[").replace("]", "\\]")
+    t = re.sub(r"\s*[\u2600-\u27bf\ufe0f\u200d\U0001f000-\U0001faff]+", "", t).strip()  # house rule: no emoji
+    return t.replace("<", "&lt;").replace("[", "\\[").replace("]", "\\]")
 
 
 def articles():
