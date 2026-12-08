@@ -31,4 +31,4 @@ Developer first (Android, Flutter, Firebase), marketer for 10+ years, now both a
 
 **Work with me:** [book a call](https://growthofinfluence.com/book-a-call/) · [chrisfountoulis.com](https://chrisfountoulis.com) · [LinkedIn](https://www.linkedin.com/in/ChrisFountoulis/)
 
-<sub>This page updates itself every Monday from the GOI site and these repos.</sub>
+<sub>This page updates itself every Monday from growthofinfluence.com and these repos.</sub>
