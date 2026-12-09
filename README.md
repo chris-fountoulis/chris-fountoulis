@@ -1,4 +1,4 @@
-### Hi, I'm Chris 👋
+### Hi, I'm Chris
 
 Co-Founder & CEO of [Growth Of Influence](https://growthofinfluence.com) and founder of [Purploom](https://purploom.com). I build AI agent systems that carry deep expertise to the people who decide: Horizon Europe dissemination and exploitation, and always-on visibility for expert firms.
 
@@ -31,4 +31,4 @@ Developer first (Android, Flutter, Firebase), marketer for 10+ years, now both a
 
 **Work with me:** [book a call](https://growthofinfluence.com/book-a-call/) · [chrisfountoulis.com](https://chrisfountoulis.com) · [LinkedIn](https://www.linkedin.com/in/ChrisFountoulis/)
 
-<sub>This page updates itself every Monday from the GOI site and these repos.</sub>
+<sub>This page updates itself every Monday from growthofinfluence.com and these repos.</sub>
