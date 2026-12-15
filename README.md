@@ -22,11 +22,11 @@ Developer first (Android, Flutter, Firebase), marketer for 10+ years, now both a
 **Latest writing**
 
 <!--ARTICLES:START-->
+- [Export Claude Memory: Move Everything Into Your AI Brain (Video Tutorial)](https://growthofinfluence.com/export-claude-memory/)
 - [Custom AI Assistant Case Study: Why We Built a Personal Super Intelligence](https://growthofinfluence.com/custom-ai-assistant-case-study/)
 - [Competitor Marketing Analysis: How to X-Ray a Rival in 2027](https://growthofinfluence.com/competitor-marketing-analysis/)
 - [Season Two, Seven Programs: Why Half the Impressions Was the Plan](https://growthofinfluence.com/meta-ads-for-universities-case-study/)
 - [TikTok Growth Case Study: Building a US Account for an App From Greece](https://growthofinfluence.com/tiktok-growth-case-study/)
-- [Reddit Growth Case Study: How a Removed Post Became 196K Views](https://growthofinfluence.com/reddit-growth-case-study/)
 <!--ARTICLES:END-->
 
 **Work with me:** [book a call](https://growthofinfluence.com/book-a-call/) · [chrisfountoulis.com](https://chrisfountoulis.com) · [LinkedIn](https://www.linkedin.com/in/ChrisFountoulis/)
